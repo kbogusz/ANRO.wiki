@@ -1,2 +1,2 @@
-Konrad Bogusz
-Maciej Pisarczyk
+* Konrad Bogusz
+* Maciej Pisarczyk
