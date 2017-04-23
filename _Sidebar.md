@@ -6,5 +6,7 @@
 =
 
 * [Autorzy](https://github.com/kbogusz/ANRO/wiki/Autorzy)
-* [RQT GRAPH](https://github.com/kbogusz/ANRO/wiki/RQT-GRAPH)
+* [L1](https://github.com/kbogusz/ANRO/wiki/L1)
+(https://github.com/kbogusz/ANRO/wiki/RQT-GRAPH)
+
 * [Strona przedmiotu](https://www.robotyka.ia.pw.edu.pl/redmine/projects/anatomia-robotow/wiki/Wiki)
