@@ -2,7 +2,7 @@
 =
 * [Home](https://github.com/kbogusz/ANRO/wiki)
 
-**----**
+
 =
 
 * [Autorzy](https://github.com/kbogusz/ANRO/wiki/Autorzy)
